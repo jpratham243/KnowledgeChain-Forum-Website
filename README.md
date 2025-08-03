@@ -125,11 +125,11 @@ KnowledgeChain/
 
 ## **Home Page:**
 
-![Home Page](https:/1)
+![Home Page](https://github.com/jpratham243/KnowledgeChain-Forum-Website/blob/main/img/ss/Screenshot_1-8-2025_131341_localhost.jpeg?raw=true)
 
 ## **Category Page:**
 
-![Category Page](https://github.com/)
+![Category Page](https://github.com/jpratham243/KnowledgeChain-Forum-Website/blob/main/img/ss/Screenshot_1-8-2025_131430_localhost.jpeg?raw=true)
 
 ## 👤 Author
 
