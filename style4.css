@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --background: #1e252b;
+  --primary-color: #262d34;
+  --secondary-color: #2c353d;
+  --text-color: #ff571a;
+}
+
+body {
+  background: var(--background);
+  height: 100vh;
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+.navbar {
+  height: 80px;
+  background: var(--primary-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 20px;
+}
+
+.logo a {
+  font-size: 26px;
+  color: var(--text-color);
+}
+
+.search_user {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.searchbar input {
+  border: none;
+  width: 300px;
+  height: 40px;
+  outline: none;
+  background: var(--secondary-color);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.searchbar .input[placeholder] {
+  color: white;
+  font-size: 20px;
+}
+
+.user_img {
+  border: 2px solid var(--text-color);
+  border-radius: 10px;
+}
+
+.user_info {
+  display: flex;
+  gap: 15 px;
+  justify-content: center;
+  align-items: center;
+}
+
+.user_info .user_img img {
+  height: 40px;
+  border-radius: 5px;
+  margin: 3px;
+}
+
+.user_info .user_detail .user_name {
+  color: white;
+  margin-left: 20px;
+}
+
+.logout input {
+  padding: 10px 20px;
+  margin-left: 20px;
+  border-radius: 10px;
+  background: var(--secondary-color);
+  border: none;
+  outline: none;
+  color: var(--text-color);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* main_content */
+
+.main {
+  width: 80%;
+  margin: 50px auto 0px;
+  height: 100vh;
+  padding: 20px;
+}
+
+.post {
+  background: var(--primary-color);
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+.allpost .post {
+  display: flex;
+  gap: 20px;
+}
+
+.allpost .post .post_img img {
+  width: 100px;
+  border-radius: 10px;
+}
+
+.post_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.post_content .post_title {
+  font-size: 25px;
+  color: white;
+}
+
+.post_desc {
+  color: white;
+  font-size: 20px;
+}
+
+.post_user {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.post_user_image img {
+  width: 30px;
+  border-radius: 50%;
+}
+
+.post_user_data {
+  display: flex;
+  flex-direction: column;
+}
+
+.post_username {
+  color: white;
+}
+
+.post_time {
+  color: #c5d0e6;
+}
+
+/* comment */
+
+.post_comment {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.post_input_comment {
+  width: 100%;
+  gap: 20px;
+}
+
+.post_input_comment form {
+  display: flex;
+  gap: 20px;
+}
+
+.post_input_comment form input[type="text"] {
+  width: 100%;
+  height: 50px;
+  border: none;
+  outline: none;
+  background: transparent;
+  border-bottom: 1px solid var(--text-color);
+  color: white;
+  font-size: 25px;
+}
+
+.post_input_comment form input[type="submit"] {
+  padding: 10px 20px;
+  margin-left: 20px;
+  border-radius: 10px;
+  background: var(--secondary-color);
+  border: none;
+  outline: none;
+  color: var(--text-color);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.post_comment .user_image img {
+  height: 50px;
+  border-radius: 50%;
+}
+
+.comment_by {
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  gap: 20px;
+  margin: 10px 0px;
+}
+
+.comment_by .user_image img {
+  height: 30px;
+  border-radius: 50%;
+}
+
+.comment_user_by {
+  color: rgb(177, 174, 174);
+}
